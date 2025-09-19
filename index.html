@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flashcards App</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" type="image/png">
+
+</head>
+<body>
+  <header>
+    <h1>📚 Flashcards Learning App</h1>
+   
+    <button id="addCardBtn">+ Add Card</button>
+  </header>
+
+  <main id="flashcardsContainer">
+    
+    <div class="flashcard">
+      <div class="front">What is HTML?</div>
+      <div class="back">A markup language for creating web pages</div>
+    </div>
+
+    <div class="flashcard">
+      <div class="front">What is CSS?</div>
+      <div class="back">A language to style web pages</div>
+    </div>
+  </main>
+
+  <div class="modal" id="cardModal">
+    <div class="modal-content">
+      <span class="closeBtn">&times;</span>
+      <h2>Add New Flashcard</h2>
+ 
+      <form id="cardForm">
+        <label for="questionInput">Question:</label>
+ 
+        <input type="text" id="questionInput" required>
+
+        <label for="answerInput">Answer:</label>
+        <input type="text" id="answerInput" required>
+
+        <button type="submit">Save Card</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="add.js"></script>
+</body>
+</html>
